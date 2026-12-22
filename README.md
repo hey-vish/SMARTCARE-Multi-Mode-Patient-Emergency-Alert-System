@@ -1,0 +1,1 @@
+# SMARTCARE-Multi-Mode-Patient-Emergency-Alert-System
